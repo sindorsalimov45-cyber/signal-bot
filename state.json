@@ -1,11 +1,19 @@
 {
- "open": {},
+ "open": {
+  "XAUUSD": {
+   "side": "BUY",
+   "entry": 3685.5,
+   "tp": 3710.5,
+   "sl": 3673.0,
+   "ts": 1796021287
+  }
+ },
  "last_bar": {
   "XAUUSD": 1794001500,
   "EURUSD": 1794002400,
   "GBPUSD": 1794002400
  },
  "last_sig": {
-  "XAUUSD": 1795993200
+  "XAUUSD": 1796017500
  }
 }
